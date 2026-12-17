@@ -1,9 +1,11 @@
 module github.com/nncdevel-io/buildpack-application-config-environment-variable-labels
 
-go 1.24.0
+go 1.24
+
+toolchain go1.24.2
 
 require (
-	github.com/buildpacks/libcnb v1.30.4
+	github.com/buildpacks/libcnb/v2 v2.0.0
 	github.com/mattn/go-zglob v0.0.6
 	github.com/onsi/gomega v1.39.1
 	github.com/paketo-buildpacks/libpak v1.73.0
@@ -17,6 +19,7 @@ require (
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/heroku/color v0.0.6 // indirect
 	github.com/imdario/mergo v0.3.16 // indirect
+	github.com/kr/pretty v0.3.1 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/mitchellh/hashstructure/v2 v2.0.2 // indirect
